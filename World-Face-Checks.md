@@ -82,3 +82,156 @@ afternoon
 evening
 
 night
+
+
+# Day of the Week
+
+Monday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":0}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Tuesday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":86400}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Wednesday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":172800}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Thursday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":259200}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Friday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":345600}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Saturday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":432000}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Sunday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":518400}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+
+Options
+
+0 - Monday
+
+86400 - Tuesday
+
+172800 - Wednesday
+
+259200 - Thursday
+
+345600 - Friday
+
+432000 - Saturday
+
+518400 - Sunday
+
+# Effects
+Used after the speaker and portrait section but within the same brackets.
+Example: "actions":[
+{"type":"speaker","content":"celine"},{"type":"portrait","content":"happy"},{"type":"effect","content":"hearts"}
+],
+
+
+Angry
+
+{"type":"effect","content":"angry"}
+
+
+Cheery
+
+{"type":"effect","content":"cheery"}
+
+
+Drop
+
+{"type":"effect","content":"drop"}
+
+
+Hearts
+
+{"type":"effect","content":"hearts"}
+
+
+Intensity
+
+{"type":"effect","content":"intensity"}
+
+
+Loud
+
+{"type":"effect","content":"loud"}
+
+
+Music Notes
+
+{"type":"effect","content":"music_notes"}
+
+
+None
+*Not used
+
+
+Shock
+
+{"type":"effect","content":"shock"}
+
+
+Sick
+
+{"type":"effect","content":"sick"}
+
+
+Sigh
+
+{"type":"effect","content":"sigh"}
+
+
+Sparkles
+
+{"type":"effect","content":"sparkles"}
+
+
+Sparkles Dark
+
+{"type":"effect","content":"sparkles_dark"}
+
+
+Surprise
+
+{"type":"effect","content":"surprise"}
+
+
+Sweat
+
+{"type":"effect","content":"sweat"}
+
+
+Options
+angry
+cheery
+drop
+hearts
+intensity
+loud
+music_notes
+none
+shock
+sick
+sigh
+sparkles
+sparkles_dark
+surprise
+sweat
+
