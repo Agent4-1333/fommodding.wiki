@@ -1,4 +1,4 @@
-Celine has 8 total portrait groups:
+# Celine has 8 total portrait groups:
 
 * Spring
 
@@ -35,7 +35,7 @@ Celine has 8 total portrait groups:
 
 Conversations will use one of the following keywords and the game will pull the correct portrait for the season/location.
 
-# Options
+## Options
 
 angry_blush
 
@@ -77,7 +77,7 @@ very_happy
 
 wink
 
-# Examples
+## Examples
 
 angry_blush
 
