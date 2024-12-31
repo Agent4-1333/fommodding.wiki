@@ -167,8 +167,9 @@ Sunday
 
 # Effects
 Used after the speaker and portrait section but within the same brackets.
-Example: "actions":[
-{"type":"speaker","content":"celine"},{"type":"portrait","content":"happy"},{"type":"effect","content":"hearts"}
+
+**Example:** "actions":[
+{"type":"speaker","content":"celine"},{"type":"portrait","content":"happy"},{"type":"**effect**","content":"**_hearts_**"}
 ],
 
 
