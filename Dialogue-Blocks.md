@@ -72,14 +72,14 @@ Always have all WorldFactChecks in the brackets, such as [WorldFactCheck] or [Wo
 
 ]
 
-Check 
+Check [World Fact Checks](https://github.com/Agent4-1333/fommodding/wiki/World-Fact-Checks)
 # Comparator
 Each World Fact Check is followed by a Comparator to determine if the World Fact Check meets the value. 
 
 **Example:** "comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
 ## Options
-It's easier to copy the World Fact Check block from with the comparator attached
+It's easier to copy the World Fact Check blocks from [World Fact Checks](https://github.com/Agent4-1333/fommodding/wiki/World-Fact-Checks) with the comparator attached
 
 Equal
 
