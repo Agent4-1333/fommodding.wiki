@@ -54,6 +54,11 @@ Specifies if the dialogue is a normal option or a gift response. Use normal when
 
 **Example:** :{"kind":"Normal",
 
+## Options
+Normal
+
+Gift
+
 # Requires
 
 _*Note: Always double check the bracket formatting [] when modifying these._
@@ -62,9 +67,42 @@ The required option is used to run all WorldFactCheck events and ensure things s
 
 Always have all WorldFactChecks in the brackets, such as [WorldFactCheck] or [WorldFactCheck,WorldFactCheck]
 
-**Example:** "requires":[]
+**Example:** "requires":[
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"npc"}}],"value":[{"Resolved":{"type":"string","content":"celine"}}],
+
+]
+
+Check 
+# Comparator
+Each World Fact Check is followed by a Comparator to determine if the World Fact Check meets the value. 
+
+**Example:** "comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+## Options
+It's easier to copy the World Fact Check block from with the comparator attached
+
+Equal
+
+NotEqual
+
+LessThanOrEqual
+
+GreaterThanOrEqual
+
 
 # Can Talk After
 Usually set to false, unless the dialogue is in a cutscene or used for a request turn in.
 
 **Example:** "can_talk_after":false,
+
+# Priority
+Priority determines how likely the conversation is to be chosen.
+
+**Example:** "priority":"Normal"}
+
+## Options
+Basement - Used as a last resort
+Normal - Standard for most dialogue
+Max - Used for/after story moments or high important dialogue
+
+
