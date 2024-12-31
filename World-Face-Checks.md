@@ -11,7 +11,7 @@ Pleasant
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"weather"}}],"value":[{"Resolved":{"type":"string","content":"pleasant"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
-Options
+## Options
 
 rainy
 
@@ -40,7 +40,7 @@ Winter
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"season"}}],"value":[{"Resolved":{"type":"i64","content":7257600}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
 
-Options
+## Options
 
 0 - Spring
 
@@ -73,7 +73,7 @@ Night
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"time_of_day"}}],"value":[{"Resolved":{"type":"string","content":"night"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
 
-Options
+## Options
 
 morning
 
@@ -121,7 +121,7 @@ Sunday
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":518400}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
 
-Options
+## Options
 
 0 - Monday
 
@@ -218,20 +218,35 @@ Sweat
 {"type":"effect","content":"sweat"}
 
 
-Options
+## Options
+
 angry
+
 cheery
+
 drop
+
 hearts
+
 intensity
+
 loud
+
 music_notes
+
 none
+
 shock
+
 sick
+
 sigh
+
 sparkles
+
 sparkles_dark
+
 surprise
+
 sweat
 
