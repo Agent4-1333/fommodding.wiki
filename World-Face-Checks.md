@@ -1,4 +1,32 @@
-World Fact Checks are used in dialogue blocks to determine if the block can be used in a conversation.
+World Fact Checks are used to determine weather, seasons, time of day, day of the week, dialogue events, and the character being talked to. Below are a few examples, while all specifics (for viewing and copying) can be found farther in the document.
+
+_Note: The talking to character WorldFactCheck is required for all dialogue as it tells the game who owns the dialogue_
+
+
+Talking to Celine
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"npc"}}],"value":[{"Resolved":{"type":"string","content":"celine"}}
+
+_*Checks the NPC to ensure it’s Celine_
+
+
+
+Winter Season
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"season"}}],"value":[{"Resolved":{"type":"i64","content":7257600}}
+
+_*Checks the Season to be 7257600, the winter season ID_
+
+
+
+Friday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_of_the_week"}}],"value":[{"Resolved":{"type":"i64","content":345600}}
+
+_*Checks the Day to be 345600, the ID for Friday_
+
+
+
 
 # Weather
 
