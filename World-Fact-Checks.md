@@ -27,6 +27,7 @@ _*Checks the Day to be 345600, the ID for Friday_
 
 
 
+**Always** have all WorldFactChecks in the brackets, such as [WorldFactCheck] or [WorldFactCheck1,WorldFactCheck2]
 
 # Weather
 
