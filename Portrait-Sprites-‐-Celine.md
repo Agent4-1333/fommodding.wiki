@@ -1,4 +1,5 @@
-# Celine has 8 total portrait groups:
+# Celine 
+Celine has 8 total portrait groups:
 
 * Spring
 
