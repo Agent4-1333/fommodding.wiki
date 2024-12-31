@@ -1,0 +1,1 @@
+World Fact Checks are used in dialogue blocks to determine if the block can be used in a conversation.
