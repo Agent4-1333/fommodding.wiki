@@ -176,36 +176,43 @@ Angry
 
 {"type":"effect","content":"angry"}
 
+![angry](https://github.com/user-attachments/assets/e6230b19-4772-4ff4-9215-33ad07ecfb35)
 
 Cheery
 
 {"type":"effect","content":"cheery"}
 
+![cheery](https://github.com/user-attachments/assets/e5cafe37-e46c-4e48-9164-434226952a59)
 
 Drop
 
 {"type":"effect","content":"drop"}
 
+![drop](https://github.com/user-attachments/assets/9f9f085d-ff45-43fe-9a8c-c69f593026b1)
 
 Hearts
 
 {"type":"effect","content":"hearts"}
 
+![hearts](https://github.com/user-attachments/assets/d366bdaa-fea9-4f38-ac21-639177d2a3cb)
 
 Intensity
 
 {"type":"effect","content":"intensity"}
 
+![intensity](https://github.com/user-attachments/assets/80a289de-bab3-459f-ae23-5011fc0b610b)
 
 Loud
 
 {"type":"effect","content":"loud"}
 
+![loud](https://github.com/user-attachments/assets/0f211d75-0c15-4c17-a63f-b1b16f49cca1)
 
 Music Notes
 
 {"type":"effect","content":"music_notes"}
 
+![music notes](https://github.com/user-attachments/assets/37f48c32-404d-4db5-87c4-728abc5c5990)
 
 None
 *Not used
@@ -215,36 +222,43 @@ Shock
 
 {"type":"effect","content":"shock"}
 
+![shock](https://github.com/user-attachments/assets/f94fe68c-9487-4651-9000-afe74eb6851c)
 
 Sick
 
 {"type":"effect","content":"sick"}
 
+![sick](https://github.com/user-attachments/assets/5e07739d-9dbd-44c3-b092-eb3825d08a98)
 
 Sigh
 
 {"type":"effect","content":"sigh"}
 
+![sigh](https://github.com/user-attachments/assets/2282a12e-1659-4425-ae91-bb7b06d166d5)
 
 Sparkles
 
 {"type":"effect","content":"sparkles"}
 
+![sparkles](https://github.com/user-attachments/assets/b95fc0d2-3c1a-41b2-82fc-6505c87b8afe)
 
 Sparkles Dark
 
 {"type":"effect","content":"sparkles_dark"}
 
+![sparkles dark](https://github.com/user-attachments/assets/e5287dc5-dc12-445c-8628-39a301fceb69)
 
 Surprise
 
 {"type":"effect","content":"surprise"}
 
+![surprise](https://github.com/user-attachments/assets/ebfa1254-2d14-479d-a83e-b93496ddf2d7)
 
 Sweat
 
 {"type":"effect","content":"sweat"}
 
+![sweat](https://github.com/user-attachments/assets/d7619c25-f9c2-4ac1-8dd2-fd4a71c1157b)
 
 ## Options
 
