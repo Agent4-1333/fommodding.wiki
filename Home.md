@@ -10,7 +10,9 @@ Note: I'm still slowly converting what I have saved in google docs over to this 
 ## General
 FoM Unofficial Discord Server - https://discord.com/invite/unofficial-fom
 
-MoMI - https://github.com/Garethp/Mods-of-Mistria-Installer
+Mods of Mistria Installer - MoMI
+* Nexus - https://www.nexusmods.com/fieldsofmistria/mods/78
+* GitHub - https://github.com/Garethp/Mods-of-Mistria-Installer
 
 Nexus FoM page - https://www.nexusmods.com/fieldsofmistria
 
