@@ -29,6 +29,19 @@ _*Checks the Day to be 345600, the ID for Friday_
 
 **Always** have all WorldFactChecks in the brackets, such as [WorldFactCheck] or [WorldFactCheck1,WorldFactCheck2]
 
+# Any
+The Any option is used to check for multiple of the same World Fact Check, such as if the season is Summer or Autumn.
+
+{"Any":[[WorldFactCheck1,WorldFactCheck2],false]}
+
+{"Any":[[
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"season"}}],"value":[{"Resolved":{"type":"i64","content":2419200}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"season"}}],"value":[{"Resolved":{"type":"i64","content":7257600}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+],false]}
+
 # Weather
 
 Rainy
