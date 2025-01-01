@@ -294,3 +294,38 @@ surprise
 
 sweat
 
+# Gift Responses
+Gift responses use the king Gift, and two main World Fact Checks. Gift Given, and Gift Desire.
+
+Example:
+
+"Conversations/Bank/Celine/Gift Lines/gift_lines/lilac":
+{"kind":"**Gift**","requires":[
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"npc"}}],"value":[{"Resolved":{"type":"string","content":"celine"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"**gift_given**"}}],"value":[{"Resolved":{"type":"string","content":"_**lilac**_"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"**gift_desire**"}}],"value":[{"Resolved":{"type":"string","content":"_**liked**_"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+],
+"writes":[{"name":[{"Resolved":{"type":"string","content":"Conversations/Bank/Celine/Gift Lines/gift_lines/lilac"}}],"value":{"type":"float","content":1.0},"expires":1209600}],"actions":[],"lines":{"init":{"local":"conversations/talkative_celine/gift/lilac/init","writes":[],"actions":[{"type":"speaker","content":"celine"},{"type":"portrait","content":"happy"},{"type":"effect","content":"sparkles"}],"next_line_behavior":{"type":"finish"}}},"multiple_speakers_in_conversation":false,"speakers_in_conversation":["celine"],"can_talk_after":true,"priority":"Normal"}
+
+# Gift Check
+Checks the given gift to see if it matches. All gift items are named in the t2_input file.
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"**gift_given**"}}],"value":[{"Resolved":{"type":"string","content":"_**plum_blossom**_"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+# Gift Desire
+_Note: Unsure fully on this part. Just following the code._
+
+Gift desire checks how much the NPC likes the gift and helps ensure the correct dialogue is chosen in response.
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"gift_desire"}}],"value":[{"Resolved":{"type":"string","content":"loved"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+## Options
+loved
+
+liked
+
+neutral
+
+disliked
+
+hated
