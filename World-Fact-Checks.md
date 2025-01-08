@@ -179,6 +179,14 @@ Sunday
 
 518400 - Sunday
 
+# Location
+Used to check where the NPC is located
+
+
+Inn
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"location"}}],"value":[{"Resolved":{"type":"string","content":"inn"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
 # Effects
 Used after the speaker and portrait section but within the same brackets.
 
