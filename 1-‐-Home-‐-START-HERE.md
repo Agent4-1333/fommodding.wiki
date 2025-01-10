@@ -13,7 +13,7 @@ What you'll need:
 * A PC or Laptop to edit and install FoM and it's mods on
 * An attitude to mess-around and troubleshoot why stuff doesn't work when it should be working (modding at it's finest) 
 
-After installing MOMI and setting a mods folder in your FoM, jump to 
+After installing MOMI and setting a mods folder in your FoM, jump to the [Overview](https://github.com/Agent4-1333/fommodding/wiki/2-‐-Mod-Overview) tab
 
 # General Resources
 ## General
