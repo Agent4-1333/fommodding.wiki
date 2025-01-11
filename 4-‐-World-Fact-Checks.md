@@ -180,14 +180,14 @@ Sunday
 518400 - Sunday
 
 # Location
-Used to check where the NPC is located
+Used to check where the NPC is located. Similar to checking the NPCs Activities and Routines.
 
 Inn
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"location"}}],"value":[{"Resolved":{"type":"string","content":"inn"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
 # Activities 
-Used for seeing what the NPC is doing, similar to seeing where the NPCs location is. 
+Used for seeing what the NPC is doing, similar to seeing the NPCs Routine and where the NPCs Location is. 
 
 Replace celine_activity with the "npc"_activity of the npc you want to check.
 
@@ -207,6 +207,23 @@ Darcy
 Merri
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_merri_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+# Routine
+Used to see what the NPC is doing, similar to checking Activities and Locations.
+
+Note: Replace Celine_route with "npc"_route of the npc you want to check. And replace manor_house_gardening with the routine the npc should be doing.
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_routine"}}],"value":[{"Resolved":{"type":"string","content":"manor_house_gardening"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+## Gardening
+Checks to see if Celine is gardening at the manor or her house.
+
+{"Any":[[{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_routine"}}],"value":[{"Resolved":{"type":"string","content":"manor_house_gardening"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_routine"}}],"value":[{"Resolved":{"type":"string","content":"celine_gardening"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}],false]}
+
+## Foraging
+Checks to see if Celine is foraging at the Eastern Road or Haydens Farm
+
+{"Any":[[{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_routine"}}],"value":[{"Resolved":{"type":"string","content":"eastern_road_foraging_north"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_routine"}}],"value":[{"Resolved":{"type":"string","content":"haydens_farm_foraging"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}],false]}
 
 # Expiration
 There are two parts of the expiration tag. The WorldFactCheck checks if the Dialogue Block is available or has been used. The second part goes into the first write[] option and sets the expiration date for when the Dialogue Block can be used again
