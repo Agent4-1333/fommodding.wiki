@@ -182,10 +182,22 @@ Sunday
 # Location
 Used to check where the NPC is located
 
-
 Inn
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"location"}}],"value":[{"Resolved":{"type":"string","content":"inn"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+# Expiration
+There are two parts of the expiration tag. The WorldFactCheck checks if the Dialogue Block is available or has been used. The second part goes into the first write[] option and sets the expiration date for when the Dialogue Block can be used again
+
+Note: Replace MISSING/EXAMPLE/TEXT with the dialogue tag, such as conversation/talkative_celine/goodday
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"MISSING/EXAMPLE/TEXT"}}],"value":[{"Resolved":{"type":"undefined"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":0,"numeric_must_be_positive":false}},
+
+{"name":[{"Resolved":{"type":"string","content":"MISSING/EXAMPLE/TEXT"}}],"value":{"type":"float","content":1.0},"expires":9676800}
+
+## Example
+
+![goodday example](https://github.com/user-attachments/assets/654079e6-ec94-47e8-94e6-be0d46c6e79e)
 
 # Effects
 Used after the speaker and portrait section but within the same brackets.
