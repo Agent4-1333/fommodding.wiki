@@ -99,6 +99,7 @@ Winter
 
 
 # Time of Day
+Similar to Day Time. Used for general dialogue.
 
 Morning
 
@@ -130,6 +131,49 @@ evening
 
 night
 
+# Day Time
+Used to compare the current time to the entered amount. Still confirming how it works but seems to change by 3600, likely one in game hour.
+
+Greater or equal
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_time"}}],"value":[{"Resolved":{"type":"i64","content":57600}}],"comparator":"GreaterThanOrEqual","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+Less than or equal
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"day_time"}}],"value":[{"Resolved":{"type":"i64","content":50400}}],"comparator":"LessThanOrEqual","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+## Options
+21600
+
+28800
+
+32400
+
+36000
+
+39600
+
+43200
+
+46800
+
+50400
+
+54000
+
+57600
+
+61200
+
+64800
+
+68400
+
+72000
+
+75600
+
+82800
 
 # Day of the Week
 
@@ -184,12 +228,23 @@ Sunday
 
 518400 - Sunday
 
-# Location
+# Location and Traveling to/from
 Used to check where the NPC is located. Similar to checking the NPCs Activities and Routines.
 
+## At Location
 Inn
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"location"}}],"value":[{"Resolved":{"type":"string","content":"inn"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
+
+## Traveling To Location
+General Store
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_is_traveling_to_location"}}],"value":[{"Resolved":{"type":"string","content":"general_store_store"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+## Traveling From Location
+Bathhouse
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_is_traveling_from_location"}}],"value":[{"Resolved":{"type":"string","content":"bathhouse_change_room"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
 
 # Activities 
 Used for seeing what the NPC is doing, similar to seeing the NPCs Routine and where the NPCs Location is. 
@@ -212,6 +267,15 @@ Darcy
 Merri
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_merri_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+## Drinks & Food
+Having a drink
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"drink"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+Eating
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"eat"}}],"comparator":"NotEqual","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
 
 # Routine
 Used to see what the NPC is doing, similar to checking Activities and Locations.
