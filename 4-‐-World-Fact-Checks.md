@@ -186,6 +186,28 @@ Inn
 
 {"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"location"}}],"value":[{"Resolved":{"type":"string","content":"inn"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}
 
+# Activities 
+Used for seeing what the NPC is doing, similar to seeing where the NPCs location is. 
+
+Replace celine_activity with the "npc"_activity of the npc you want to check.
+
+## Saturday Stalls
+Louis
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_louis_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+Vera
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_vera_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+Darcy
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_darcy_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
+Merri
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"celine_activity"}}],"value":[{"Resolved":{"type":"string","content":"visit_merri_stall"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
 # Expiration
 There are two parts of the expiration tag. The WorldFactCheck checks if the Dialogue Block is available or has been used. The second part goes into the first write[] option and sets the expiration date for when the Dialogue Block can be used again
 
