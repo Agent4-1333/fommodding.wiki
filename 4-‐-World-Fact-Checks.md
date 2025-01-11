@@ -42,6 +42,11 @@ The Any option is used to check for multiple of the same World Fact Check, such 
 
 ],false]}
 
+# NPC
+Should be included with every conversation and gift check. Confirms that the player is talking to the correct NPC.
+
+{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"npc"}}],"value":[{"Resolved":{"type":"string","content":"celine"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}},
+
 # Weather
 
 Rainy
