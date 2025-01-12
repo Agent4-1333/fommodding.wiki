@@ -44,3 +44,7 @@ Such as conversation/talkative_celine/goodday/init": "Hello, [Ari]! It's a nice 
 Note: Follow all except the last line with a comma , to ensure the game sees the end of the line. 
 
 Example: {line one, line two, line three}
+
+Next, open the t2_output file in the conversations folder and copy/paste the following:
+
+`"conversations/MOD_NAME/CONVERSATION_NAME":{"kind":"Normal","requires":[{"WorldFactCheck":{"name":[{"Resolved":{"type":"string","content":"npc"}}],"value":[{"Resolved":{"type":"string","content":"celine"}}],"comparator":"Equal","parser":null,"subtract_from":null,"subtract":null,"priority_value":1,"numeric_must_be_positive":false}}],"writes":[],"actions":[{"type":"spoke_to","content":"celine"}],"lines":{"init":{"local":"conversations/MOD_NAME/CONVERSATION_NAME/init","writes":[],"actions":[{"type":"speaker","content":"celine"},{"type":"portrait","content":"happy"}],"next_line_behavior":{"type":"finish"}}},"multiple_speakers_in_conversation":false,"speakers_in_conversation":["celine"],"can_talk_after":false,"priority":"Normal"}`
