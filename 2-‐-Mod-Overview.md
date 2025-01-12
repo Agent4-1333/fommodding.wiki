@@ -7,8 +7,8 @@ When creating dialogue mods with MOMI, you will want the following:
 mods - the folder used to add mods to Fields of Mistria.
 
 Your Mod Folder - The main folder of your mod, Talkative Celine is used as the example. Name this folder the name of your mod and put it in your mods folder.
-![mods folder](https://github.com/user-attachments/assets/ea820142-8df7-468b-b928-689bb50c1bcd)
 
+![mods folder](https://github.com/user-attachments/assets/ea820142-8df7-468b-b928-689bb50c1bcd)
 
 Inside the mods folder, you will want to add the following:
 
@@ -39,3 +39,8 @@ To start, open the localisation file and enter the following:
     "conversations/MOD_NAME/CONVERSATION_NAME/init": "This is a test line!."
     }`
 
+Such as conversation/talkative_celine/goodday/init": "Hello, [Ari]! It's a nice day today."
+
+Note: Follow all except the last line with a comma , to ensure the game sees the end of the line. 
+
+Example: {line one, line two, line three}
