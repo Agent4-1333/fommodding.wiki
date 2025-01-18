@@ -16,4 +16,6 @@
 
 [Celine](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Celine)
 
+[Eiland](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Eiland)
+
 [March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March)
