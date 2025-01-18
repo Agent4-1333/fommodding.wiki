@@ -4,6 +4,10 @@
 [Creating a Mod](https://github.com/Agent4-1333/fommodding/wiki/Mod-Setup-Overview)
 
 [Dialogue Block](https://github.com/Agent4-1333/fommodding/wiki/Dialogue-Blocks)
+
+# Variables
+[WorldFactChecks](https://github.com/Agent4-1333/fommodding/wiki/World-Fact-Checks)
+
 # Portraits
 ## Bachelorette
 [Celine](https://github.com/Agent4-1333/fommodding/wiki/5-‐-Portrait-Sprites-‐-Celine)
