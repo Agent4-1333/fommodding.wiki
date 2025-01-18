@@ -9,9 +9,7 @@
 [WorldFactChecks](https://github.com/Agent4-1333/fommodding/wiki/World-Fact-Checks)
 
 # Portraits
-## Bachelorette
+## Bachelor/Bachelorette
 [Celine](https://github.com/Agent4-1333/fommodding/wiki/5-‐-Portrait-Sprites-‐-Celine)
 
-
-## Bachelor
 [March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March)
