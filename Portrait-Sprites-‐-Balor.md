@@ -26,5 +26,36 @@ Balor has 5 total portrait groups:
 Conversations will use one of the following keywords and the game will pull the correct portrait for the season/location.
 
 ## Options
+angry_blush
+
+blush
+
+blush_special
+
+concerned
+
+embarrassed
+
+happy
+
+hope_special
+
+mad
+
+neutral
+
+sad
+
+sigh
+
+sincere_special
+
+sly
+
+think
+
+ugh
+
+wink
 
 ## Examples
