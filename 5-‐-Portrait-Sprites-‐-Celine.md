@@ -1,4 +1,4 @@
-Note: This page will have spoilers for the different sprites of NPCs in the game.
+Note: This page will have spoilers for the sprites in the game.
 
 # Celine 
 Celine has 8 total portrait groups:
