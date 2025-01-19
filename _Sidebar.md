@@ -23,3 +23,5 @@
 [March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March)
 
 [Reina](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Reina)
+
+[Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis)
