@@ -26,3 +26,4 @@
 [Darcy](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Darcy) 
 [Louis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Louis) 
 [Merri](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Merri) 
+[Vera](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Vera)
