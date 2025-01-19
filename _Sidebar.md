@@ -10,11 +10,11 @@
 
 # Portraits
 ## Bachelor/Bachelorette
-[Adeline](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Adeline)   
-[Balor](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Balor)   
-[Celine](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Celine)   
-[Eiland](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Eiland)   
-[Hayden](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Hayden)   
-[March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March)   
-[Reina](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Reina)   
+[Adeline](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Adeline) 
+[Balor](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Balor) 
+[Celine](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Celine) 
+[Eiland](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Eiland) 
+[Hayden](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Hayden) 
+[March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March) 
+[Reina](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Reina) 
 [Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis)
