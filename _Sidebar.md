@@ -19,3 +19,4 @@
 [Reina](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Reina) 
 [Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis) 
 [Juniper](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Juniper) 
+[Valen](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Valen)
