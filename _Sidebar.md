@@ -18,4 +18,6 @@
 
 [Eiland](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Eiland)
 
+[Hayden](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Hayden)
+
 [March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March)
