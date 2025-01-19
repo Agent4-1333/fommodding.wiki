@@ -17,4 +17,5 @@
 [Hayden](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Hayden) 
 [March](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-March) 
 [Reina](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Reina) 
-[Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis)
+[Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis) 
+[Juniper](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Juniper) 
