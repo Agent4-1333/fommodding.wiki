@@ -27,6 +27,7 @@
 [Elsie](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Elsie) 
 [Errol](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Errol) 
 [Hemlock](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Hemlock) 
+[Holt](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Holt) 
 
 ## Saturday Market
 [Darcy](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Darcy) 
