@@ -23,6 +23,7 @@
 
 ## Townsfolk
 [Dell](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Dell) 
+[Dozy](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Dozy) 
 
 ## Saturday Market
 [Darcy](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Darcy) 
