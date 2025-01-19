@@ -35,18 +35,24 @@ ugh
 ## Examples
 happy
 
+![spr_portrait_dozy_spring_happy_0](https://github.com/user-attachments/assets/bfd38ec2-9fe6-4789-bc9f-47dd5aeb3719)
 
 mad
 
+![spr_portrait_dozy_spring_mad_0](https://github.com/user-attachments/assets/199e4e87-7ba1-45ae-a848-e180695e0911)
 
 neutral
 
+![spr_portrait_dozy_spring_neutral_0](https://github.com/user-attachments/assets/e3b7f92f-65c0-4bf3-b273-4dd2a3c76a66)
 
 neutral_closed
 
+![spr_portrait_dozy_spring_neutral_closed_0](https://github.com/user-attachments/assets/b1570475-5b43-44fc-9098-53cdab7aaf4b)
 
 sad
 
+![spr_portrait_dozy_spring_sad_0](https://github.com/user-attachments/assets/b74bd858-3646-4624-9a4f-dc174cfdd912)
 
 ugh
 
+![spr_portrait_dozy_spring_ugh_0](https://github.com/user-attachments/assets/9eb245ac-0271-4729-b311-936e4580bd26)
