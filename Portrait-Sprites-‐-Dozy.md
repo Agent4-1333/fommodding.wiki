@@ -1,6 +1,6 @@
 Note: This page will have spoilers for the sprites in the game.
 # Dozy
-Dozy has 4 total portrait groups:
+Dozy has 4 total portrait groups (Seems to be the same for Dozy):
 
 * Spring
 
