@@ -20,6 +20,7 @@
 [Ryis](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Ryis) 
 [Juniper](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Juniper) 
 [Valen](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Valen)
+[Nora](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Nora) 
 
 ## Townsfolk
 [Dell](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Dell) 
