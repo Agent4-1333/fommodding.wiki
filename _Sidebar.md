@@ -31,6 +31,7 @@
 [Henrietta](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Henrietta) 
 [Josephine](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Josephine) 
 [Landen](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Landen) 
+[Luc](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Luc) 
 
 ## Saturday Market
 [Darcy](https://github.com/Agent4-1333/fommodding/wiki/Portrait-Sprites-‐-Darcy) 
